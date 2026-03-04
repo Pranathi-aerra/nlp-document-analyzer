@@ -1,0 +1,3 @@
+Natural Language Processing (NLP) is a field of artificial intelligence.
+It focuses on the interaction between computers and human language.
+Tokenization, keyword extraction, and summarization are important NLP tasks.
